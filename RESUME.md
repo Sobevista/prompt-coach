@@ -1,4 +1,5 @@
 # RESUME — entry point
+*Checked 2026-12-22 against the repo: product unchanged since 2026-07-11; no tester result is on record; the next step still stands.*
 *"Follow RESUME.md" lands here. Chassis completed 2026-07-11 (R1 rollout — this repo already had README + BUILD_OUTLINE + tests; this file closes the entry gap).*
 
 ## What this is
@@ -14,4 +15,4 @@ Doc/product repo — no build step, no secrets, no CI by design (nothing mechani
 Judgment content is NEVER patched only in the prompt or trainer.html — fix the Knowledge Base (Layer 1, in the harness), then re-render here (Layer 2). The v1/trainer drift bug made this law.
 
 ## Where things stand
-Phase 5 (cohort zero + v1.1 certification). v1.1's trigger changes are NOT persona re-tested — re-run the blind rig before wide distribution. Chelsie has the test kit pending.
+Phase 5 (cohort zero + v1.1 certification). v1.1's trigger changes are NOT persona re-tested — re-run the blind rig before wide distribution. Chelsie has the test kit pending; no result from her or any tester is on record in this repo (`Friction_Log.md` is still the blank form).
